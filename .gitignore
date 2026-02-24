@@ -1,0 +1,10 @@
+website/**
+.codemind/wiki/**/**
+.codemind/wiki/**
+.codemind/log/**
+.codemind/chroma/**
+.codemind/logs/**
+.codemind/cache.json
+.codemind/chunks.json
+.codemind/symbols.json
+

@@ -1,0 +1,14 @@
+#!/usr/bin/env python3
+# codemind CLI 入口点
+import sys
+import os
+
+# 添加项目根目录到 Python 路径
+codemind_dir = os.path.dirname(os.path.abspath(__file__))
+superagent_dir = os.path.dirname(codemind_dir)
+sys.path.insert(0, superagent_dir)
+
+from codemind.main import app
+
+if __name__ == "__main__":
+    app()
